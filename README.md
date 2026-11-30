@@ -51,6 +51,7 @@ Four new fighters. New arcade stories. Two ways to play on NAOMI.
 Fixed & Polished:
 
 - Fixed the delayed start of Gen’s stage music.
+- Fixed Ingrid special lock.
 - Fixed a crash during CPU-controlled Yun fights.
 - Fixed Yun’s 1P and 2P banner spacing on the character select screen.
 - Fixed two missing lines in Ingrid’s post-battle dialogue with Ryu and restored her pre-battle dialogue with M. Bison.
